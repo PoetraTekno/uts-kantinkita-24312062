@@ -33,7 +33,7 @@ KantinKita adalah sistem manajemen transaksi dan pemesanan digital yang dirancan
 
 ## Cara Menggunakan Repositori
 
-1. _Clone_ repositori ini ke komputer lokal menggunakan perintah:
+   _Clone_ repositori ini ke komputer lokal menggunakan perintah:
    ```bash
    git clone https://github.com/PoetraTekno/uts-kantinkita-24312062.git
    ```
