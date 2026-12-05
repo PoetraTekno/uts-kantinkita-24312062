@@ -10,4 +10,6 @@
 ## Fitur Di Luar Lingkup (Out-of-Scope)
 
 1. **Integrasi Payment Gateway Otomatis:** Pembayaran masih dicatat manual oleh kasir (Tunai/QRIS statis) tanpa verifikasi mutasi bank otomatis.
+   - _Alasan Pengecualian:_ Membutuhkan proses verifikasi legalitas usaha dan biaya administrasi transaksi pihak ketiga yang memperlambat target peluncuran rilis pertama.
 2. **Layanan Pengantaran (Delivery) ke Gedung Kuliah:** Sistem hanya melayani pengambilan langsung di stan kantin (_pickup_).
+   - _Alasan Pengecualian:_ Keterbatasan tenaga kurir di tiap stan kantin sehingga fokus utama rilis pertama adalah mengurai antrean di lokasi stan.
