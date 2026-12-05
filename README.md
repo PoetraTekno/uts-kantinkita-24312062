@@ -1,5 +1,3 @@
-# uts-kantinkita-24312062
-
 # KantinKita
 
 ## Tujuan Proyek
